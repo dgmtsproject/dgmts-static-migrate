@@ -56,6 +56,7 @@ const TeamEmployeesAdminPage = lazy(() => import('./pages/TeamEmployeesAdminPage
 const TeamLeadersAdminPage = lazy(() => import('./pages/TeamLeadersAdminPage/TeamLeadersAdminPage'));
 const CredentialsManagement = lazy(() => import('./pages/CredentialsManagement/CredentialsManagement'));
 const EventAdminPage = lazy(() => import('./pages/EventAdminPage/EventAdminPage'));
+const CareerAdminPage = lazy(() => import('./pages/CareerAdminPage/CareerAdminPage'));
 const PaymentsAdminPage = lazy(() => import('./pages/PaymentsAdminPage/PaymentsAdminPage'));
 const PaymentPortalUsersPage = lazy(() => import('./pages/PaymentPortalUsersPage/PaymentPortalUsersPage'));
 
@@ -181,6 +182,11 @@ function App() {
             <Route path="/admin/event-management" element={
               <Suspense fallback={<div className="loading-page"><div className="loading-spinner"></div><p>Loading...</p></div>}>
                 <EventAdminPage />
+              </Suspense>
+            } />
+            <Route path="/admin/careers" element={
+              <Suspense fallback={<div className="loading-page"><div className="loading-spinner"></div><p>Loading...</p></div>}>
+                <CareerAdminPage />
               </Suspense>
             } />
             <Route path="/admin/credentials" element={

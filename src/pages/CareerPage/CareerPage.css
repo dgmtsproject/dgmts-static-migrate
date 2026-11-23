@@ -71,3 +71,7 @@
 .job-opening a:hover {
   text-decoration: underline;
 }
+
+.job-opening .job-text {
+  white-space: pre-line;
+}

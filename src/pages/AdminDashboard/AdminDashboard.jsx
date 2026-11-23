@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { Eye, EyeOff, FileText, Mail, Users, Settings, CalendarDays, DollarSign, Newspaper, UserSquare2, Crown } from 'lucide-react'
+import { Eye, EyeOff, FileText, Mail, Users, Settings, CalendarDays, DollarSign, Newspaper, UserSquare2, Crown, Briefcase } from 'lucide-react'
 import { checkAdminSession, verifyAdminPassword, verifyAdminEmail, resetAdminPasswordWithEmail } from '../../utils/adminAuth'
 import './AdminDashboard.css'
 
@@ -150,6 +150,13 @@ function AdminDashboard() {
       icon: CalendarDays,
       path: '/admin/event-management',
       color: '#9c27b0'
+    },
+    {
+      title: 'Career Management',
+      description: 'Add, edit, and remove job openings shown on the Careers page',
+      icon: Briefcase,
+      path: '/admin/careers',
+      color: '#0d7a8a'
     },
     {
       title: 'Payments',
