@@ -20,6 +20,14 @@ import kings_masons_logo from '../../assets/logos/kings_mason.png';
 import mimar_logo from '../../assets/logos/mimar.png';
 import o_berry_logo from '../../assets/logos/o_berry.png';
 import wright_angle_logo from '../../assets/logos/wright_angle.png';
+import ardent_logo from '../../assets/logos/ardent.png';
+import aero_systems_logo from '../../assets/logos/aero_systems.png';
+import ca_murren_logo from '../../assets/logos/ca_murren.png';
+import skanska_svg_logo from '../../assets/logos/skanska.svg';
+import terracon_logo from '../../assets/logos/terracon.png';
+import wmc_logo from '../../assets/logos/wmc.png';
+import traylor_logo from '../../assets/logos/traylor.png';
+import hensel_phelps_logo from '../../assets/logos/hensel_phelps.png';
 
 
 const ClientsPage = () => {
@@ -42,17 +50,17 @@ const ClientsPage = () => {
   // Complete list of actual DGMTS clients with random solid colors
   const clients = [
     { "name": "AECOM", "website": "https://aecom.com/", "bgColor": 'green' },
-    { "name": "AERO Systems Engineering", "website": "https://www.aerosys.net/", logo_url:"https://www.aerosys.net/wp-content/uploads/2022/09/ase-logo-larg.png", "bgColor": '#bf9b30'},
+    { "name": "AERO Systems Engineering", "website": "https://www.aerosys.net/", logo_url: aero_systems_logo, "bgColor": '#bf9b30'},
     { "name": "Aldridge Electric Inc", "website": "https://www.aldridgegroup.com/", "bgColor": 'red' },
     { "name": "Allan Myers", "website": "https://www.allanmyers.com/", "bgColor": 'grey', logo_url:"https://www.ibuildamerica.com/wp-content/uploads/2018/07/Allan-Myers-Corporate-Logo.png"},
     { "name": "Alpha Corporation", "website": "https://www.alphacorporation.com/", logo_url:"https://www.alphacorporation.com/wp-content/uploads/2016/06/Alpha-Corporation-Logo-WEB-120-px.png", "bgColor": 'lightblue'},
     { "name": "Anchor Construction Corporation", "website": "https://anchorconst.com/", "bgColor": getRandomColor() },
-    { "name": "Ardent Company LLC", "website": "https://ardentco.com/","bgColor": getRandomColor()},
+    { "name": "Ardent Company LLC", "website": "https://ardentco.com/", logo_url: ardent_logo, "bgColor": getRandomColor()},
     { "name": "ATCS", "website": "https://atcs.com/" ,logo_url:"https://atcs.com/wp-content/uploads/ATCS-logo-2022-NAVY-header-340x156-small.png","bgColor": getRandomColor()},
     { "name": "AtkinsRéalis", "website": "https://www.atkinsrealis.com/" , logo_url: atkin_logo,"bgColor": getRandomColor()},
     { "name": "Black & Veatch", "website": "https://www.bv.com/" ,"bgColor": getRandomColor()},
     { "name": "Branscome Paving Co", "website": "https://branscome.com/" ,"bgColor": getRandomColor()},
-    { "name": "C.A. Murren & Sons Co., Inc", "website": "https://camurren.com/" ,"bgColor": getRandomColor(), logo_url:"https://camurren.com/wp-content/uploads/2014/11/logo-90.png"},
+    { "name": "C.A. Murren & Sons Co., Inc", "website": "https://camurren.com/" ,"bgColor": getRandomColor(), logo_url: ca_murren_logo},
     { "name": "Capitol Riverfront", "website": "https://www.capitolriverfront.org/" ,"bgColor": getRandomColor()},
     { "name": "Case Architects and Remodelers", "website": "https://www.casedesign.com/", logo_url:"https://www.casedesign.com/wp-content/themes/case-redesign/images/case-logo.svg" ,"bgColor": getRandomColor()},
     { "name": "CES Consulting LLC", "website": "https://ces-consultingllc.com/" ,"bgColor": getRandomColor(), logo_url:"https://ces-consultingllc.com/wp-content/uploads/2023/05/logo.png"},
@@ -79,6 +87,7 @@ const ClientsPage = () => {
     { "name": "Haley and Aldrich Inc", "website": "https://www.haleyaldrich.com/" ,"bgColor": getRandomColor(), logo_url:"https://www.haleyaldrich.com/wp-content/themes/_ws/logo.svg"},
     { "name": "Halo Development LLC", "website": "https://www.halo-development.com/", logo_url:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqrRbXbvaLl2zfLlPM3TDYZvsng5vn8cceFQ&s" ,"bgColor": getRandomColor()},
     { "name": "HDR Inc", "website": "https://www.hdrinc.com/", logo_url: hdr_logo ,"bgColor": getRandomColor()},
+    { "name": "Hensel Phelps", "website": "https://www.henselphelps.com/", logo_url: hensel_phelps_logo, "bgColor": getRandomColor() },
     { "name": "HICO America", "website": "https://www.hicoamerica.com/" , logo_url: hico_america_logo ,"bgColor": getRandomColor()},
     { "name": "HRCP", "website": null , logo_url:"https://hrcpjobs.com/wp-content/uploads/2021/06/cropped-hrcp-logo-raster.png","bgColor": getRandomColor()},
     { "name": "JMT", "website": "https://jmt.com/" ,"bgColor": getRandomColor()},
@@ -99,17 +108,18 @@ const ClientsPage = () => {
     { "name": "Schnabel Engineering", "website": "https://www.schnabel-eng.com/" , logo_url: schnabel_logo,"bgColor": getRandomColor()},
     { "name": "Schnabel Foundations", "website": "https://www.schnabel.com/" , logo_url: schnabel_foundations_logo,"bgColor": getRandomColor()},
     { "name": "Shirley Contracting Company, LLC", "website": "https://shirleycontracting.com/" ,"bgColor": getRandomColor()},
-    { "name": "Skanska", "website": "https://www.skanska.com/" , logo_url:"https://www.usa.skanska.com/4ae4c0/globalassets/common-items/skanska_logotype_posblue.svg","bgColor": getRandomColor()},
+    { "name": "Skanska", "website": "https://www.skanska.com/" , logo_url: skanska_svg_logo,"bgColor": getRandomColor()},
     { "name": "T.Y. Lin International", "website": "https://www.tylin.com/" ,"bgColor": getRandomColor()},
     { "name": "Terra Site Constructors", "website": "https://terraconstructs.com/" ,"bgColor": getRandomColor(), logo_url:"https://terraconstructs.com/wp-content/uploads/Terra-Constructs-Logo-Retina-e1702596186859.png"},
-    { "name": "Terracon", "website": "https://www.terracon.com/" ,"bgColor": getRandomColor(), logo_url:"https://www.terracon.com/wp-content/uploads/2025/01/new-logo-png.webp"},
+    { "name": "Terracon", "website": "https://www.terracon.com/" ,"bgColor": getRandomColor(), logo_url: terracon_logo},
     { "name": "TGM Construction", "website": "https://www.tgmconstruction.co/", logo_url: tgm_logo ,"bgColor": getRandomColor()},
     { "name": "The King's Masons", "website": "https://kingsmasons.com/" ,"bgColor": getRandomColor(), logo_url: kings_masons_logo},
     { "name": "The Plan Source", "website": "http://www.plan-source.com/" , logo_url: plan_source_logo ,"bgColor": getRandomColor()},
     { "name": "Thomson & Cooke Architects", "website": "https://www.thomsoncooke.com/", logo_url: thomson_and_cooke_logo ,"bgColor": getRandomColor()},
+    { "name": "Traylor Bros., Inc.", "website": "https://www.traylor.com/", logo_url: traylor_logo, "bgColor": getRandomColor() },
     { "name": "VDOT", "website": "https://www.vdot.virginia.gov/" , logo_url:"https://www.vdot.virginia.gov/media/vdotvirginiagov/website-developers-only/site-assets/images/vdot-logo.png","bgColor": getRandomColor()},
     { "name": "Volkert", "website": "https://volkert.com/" ,"bgColor": getRandomColor()},
-    { "name": "Wengell, McDonnell & Costello, Inc.", "website": "https://wmcengineers.com/", logo_url:"https://wmcengineers.com/new/wp-content/uploads/2021/04/logo_transparent.png" ,"bgColor": getRandomColor()},
+    { "name": "Wengell, McDonnell & Costello, Inc.", "website": "https://wmcengineers.com/", logo_url: wmc_logo ,"bgColor": getRandomColor()},
     { "name": "Whitman, Requardt and Associates, LLP", "website": "https://wrallp.com/" ,"bgColor": getRandomColor()},
     { "name": "WMATA", "website": "https://www.wmata.com/" ,"bgColor": getRandomColor()},
     { "name": "Wright Angle Consulting, PLLC", "website": "https://wrightanglepllc.com/" ,"bgColor": getRandomColor(), logo_url: wright_angle_logo},
@@ -151,6 +161,16 @@ const ClientsPage = () => {
     const initialsEl = e.target.closest('.logo-container')?.querySelector('.initials-container');
     if (initialsEl) {
       initialsEl.style.display = 'flex';
+    }
+  };
+
+  // Brandfetch answers "no logo found" with a tiny 40x40 placeholder image that loads
+  // successfully, which used to leave a blank hexagon. Treat it as a failed logo so the
+  // initials show instead.
+  const handleLogoLoad = (e) => {
+    const img = e.target;
+    if (img.src.includes('cdn.brandfetch.io') && img.naturalWidth <= 48) {
+      handleLogoError(e);
     }
   };
 
@@ -207,6 +227,7 @@ const ClientsPage = () => {
                               loading="lazy"
                               className="client-logo"
                               onError={handleLogoError}
+                              onLoad={handleLogoLoad}
                             />
                           </div>
                         )}
