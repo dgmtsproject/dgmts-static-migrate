@@ -1,6 +1,11 @@
 import React from 'react';
 import { ResponsiveHoneycomb, Hexagon } from 'react-honeycomb';
 import './ClientsPage.css';
+import greeley_hansen_logo from '../../assets/logos/greeley_hansen_stacked.png';
+import atcs_logo from '../../assets/logos/atcs.png';
+import fort_myer_logo from '../../assets/logos/fort_myer.png';
+import halo_logo from '../../assets/logos/halo.png';
+import hrcp_logo from '../../assets/logos/hrcp.png';
 import labella_logo from '../../assets/logos/labella.png';
 import county_of_lousia_logo from '../../assets/logos/county_of_lousia.jpeg';
 import dcg_logo from '../../assets/logos/dcgcontractor.jpg';
@@ -18,7 +23,7 @@ import schnabel_foundations_logo from '../../assets/logos/schnabel.png';
 import fay_logo from '../../assets/logos/fay.png';
 import kings_masons_logo from '../../assets/logos/kings_mason.png';
 import mimar_logo from '../../assets/logos/mimar.png';
-import o_berry_logo from '../../assets/logos/o_berry.png';
+import o_berry_logo from '../../assets/logos/o_berry_stacked.png';
 import wright_angle_logo from '../../assets/logos/wright_angle.png';
 import ardent_logo from '../../assets/logos/ardent.png';
 import aero_systems_logo from '../../assets/logos/aero_systems.png';
@@ -56,7 +61,7 @@ const ClientsPage = () => {
     { "name": "Alpha Corporation", "website": "https://www.alphacorporation.com/", logo_url:"https://www.alphacorporation.com/wp-content/uploads/2016/06/Alpha-Corporation-Logo-WEB-120-px.png", "bgColor": 'lightblue'},
     { "name": "Anchor Construction Corporation", "website": "https://anchorconst.com/", "bgColor": getRandomColor() },
     { "name": "Ardent Company LLC", "website": "https://ardentco.com/", logo_url: ardent_logo, "bgColor": getRandomColor()},
-    { "name": "ATCS", "website": "https://atcs.com/" ,logo_url:"https://atcs.com/wp-content/uploads/ATCS-logo-2022-NAVY-header-340x156-small.png","bgColor": getRandomColor()},
+    { "name": "ATCS", "website": "https://atcs.com/" ,logo_url: atcs_logo,"bgColor": getRandomColor()},
     { "name": "AtkinsRéalis", "website": "https://www.atkinsrealis.com/" , logo_url: atkin_logo,"bgColor": getRandomColor()},
     { "name": "Black & Veatch", "website": "https://www.bv.com/" ,"bgColor": getRandomColor()},
     { "name": "Branscome Paving Co", "website": "https://branscome.com/" ,"bgColor": getRandomColor()},
@@ -81,15 +86,15 @@ const ClientsPage = () => {
     { "name": "F.H. Paschen", "website": "https://www.fhpaschen.com/" ,"bgColor": getRandomColor()},
     { "name": "FAY", "website": "https://www.shikunusa.com/" ,"bgColor": getRandomColor(), logo_url: fay_logo},
     { "name": "Flippo Construction Company, Inc.", "website": "https://flippo.com/" ,"bgColor": getRandomColor()},
-    { "name": "Fort Myer Construction Corp.", "website": "https://fortmyer.us/" , logo_url:"https://media.licdn.com/dms/image/v2/C4E0BAQGDd2F8xUi9Ww/company-logo_200_200/company-logo_200_200/0/1631361377624/fmcc_logo?e=2147483647&v=beta&t=_Aau1vjrnxKWa1hyWTILh_BoHgsnOLycT5zud_CUsWg","bgColor": getRandomColor()},
-    { "name": "Greeley and Hansen", "website": "https://www.greeley-hansen.com/" ,"bgColor": getRandomColor(), logo_url:"https://mma.prnewswire.com/media/803678/Greeley_and_Hansen_Logo.jpg?p=facebook"},
+    { "name": "Fort Myer Construction Corp.", "website": "https://fortmyer.us/" , logo_url: fort_myer_logo,"bgColor": getRandomColor()},
+    { "name": "Greeley and Hansen", "website": "https://www.greeley-hansen.com/" ,"bgColor": getRandomColor(), logo_url: greeley_hansen_logo},
     { "name": "Grunley Construction Company, Inc.", "website": "https://grunley.com/" ,"bgColor": getRandomColor()},
     { "name": "Haley and Aldrich Inc", "website": "https://www.haleyaldrich.com/" ,"bgColor": getRandomColor(), logo_url:"https://www.haleyaldrich.com/wp-content/themes/_ws/logo.svg"},
-    { "name": "Halo Development LLC", "website": "https://www.halo-development.com/", logo_url:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqrRbXbvaLl2zfLlPM3TDYZvsng5vn8cceFQ&s" ,"bgColor": getRandomColor()},
+    { "name": "Halo Development LLC", "website": "https://www.halo-development.com/", logo_url: halo_logo ,"bgColor": getRandomColor()},
     { "name": "HDR Inc", "website": "https://www.hdrinc.com/", logo_url: hdr_logo ,"bgColor": getRandomColor()},
     { "name": "Hensel Phelps", "website": "https://www.henselphelps.com/", logo_url: hensel_phelps_logo, "bgColor": getRandomColor() },
     { "name": "HICO America", "website": "https://www.hicoamerica.com/" , logo_url: hico_america_logo ,"bgColor": getRandomColor()},
-    { "name": "HRCP", "website": null , logo_url:"https://hrcpjobs.com/wp-content/uploads/2021/06/cropped-hrcp-logo-raster.png","bgColor": getRandomColor()},
+    { "name": "HRCP", "website": null , logo_url: hrcp_logo,"bgColor": getRandomColor()},
     { "name": "JMT", "website": "https://jmt.com/" ,"bgColor": getRandomColor()},
     { "name": "KIEWIT Corporation", "website": "https://www.kiewit.com/" ,"bgColor": getRandomColor()},
     { "name": "Kokosing Construction Company Inc", "website": "https://www.kokosing.biz/", logo_url: kokosing_logo ,"bgColor": getRandomColor()},
@@ -171,6 +176,12 @@ const ClientsPage = () => {
     const img = e.target;
     if (img.src.includes('cdn.brandfetch.io') && img.naturalWidth <= 48) {
       handleLogoError(e);
+      return;
+    }
+    // Very wide, short logos (e.g. Greeley and Hansen) are limited by the hexagon's
+    // width and end up tiny; let them use the full middle band, where it is widest.
+    if (img.naturalHeight && img.naturalWidth / img.naturalHeight > 4.5) {
+      img.classList.add('client-logo-wide');
     }
   };
 

@@ -5,7 +5,6 @@ import logoImg from '../../assets/logos/cropped-logo.png';
 import swamImg from '../../assets/logos/swam.png';
 import mbeImg from '../../assets/logos/mbe.png';
 import dbeImg from '../../assets/logos/dbe.png';
-import geo5Img from '../../assets/logos/geo5-logo.png';
 
 const Header = () => {
   // scroll behavior removed — header remains static
@@ -38,11 +37,6 @@ const Header = () => {
                     </div>
                   </div>
                 </div>
-
-                {/* Partner Logo */}
-                <div className="partner-logo">
-                  <img src={geo5Img} alt="Geo5 Authorized Partner" className="geo5-logo" />
-                </div>
               </div>
             </div>
 
@@ -52,9 +46,6 @@ const Header = () => {
                 <Link to="/" className="mobile-logo">
                   <img src={logoImg} alt="DGMTS Logo" />
                 </Link>
-                <div className="mobile-partner">
-                  <img src={geo5Img} alt="Geo5 Partner" />
-                </div>
               </div>
               
               <div className="mobile-info">

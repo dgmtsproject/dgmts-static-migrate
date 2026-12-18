@@ -104,17 +104,6 @@
   opacity: 1;
 }
 
-/* Partner Logo */
-.modern-header .partner-logo {
-  flex-shrink: 0;
-}
-
-.modern-header .geo5-logo {
-  height: 70px;
-  width: 140px;
-  min-width: 290px;
-  object-fit: contain;
-}
 
 /* Mobile Layout */
 .modern-header .header-mobile {
@@ -142,11 +131,6 @@
 
 .modern-header .mobile-logo img {
   height: 3.5rem;
-  width: auto;
-}
-
-.modern-header .mobile-partner img {
-  height: 2rem;
   width: auto;
 }
 
@@ -200,11 +184,6 @@
     font-size: 1.125rem;
   }
   
-  .modern-header .geo5-logo {
-    height: 70px;
-    width: 280px;
-    min-width: 240px;
-  }
 }
 
 @media (max-width: 768px) {
@@ -233,11 +212,6 @@
     height: 24px;
   }
   
-  .modern-header .geo5-logo {
-    height: 50px;
-    width: 160px;
-    min-width: 140px;
-  }
 }
 
 /* Responsive Adjustments */

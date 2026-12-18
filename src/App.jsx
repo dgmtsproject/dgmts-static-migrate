@@ -6,7 +6,6 @@ import HomePage from './pages/HomePage/HomePage';
 import GeotechnicalEngineeringPage from './pages/GeotechnicalEngineeringPage/GeotechnicalEngineeringPage';
 import './App.css';
 import AboutPage from './pages/AboutPage/AboutPage'; // Importing the AboutPage component
-import Geo5Page from './pages/Geo5Page/Geo5Page'; // Importing the Geo5Page component
 import ITDigitalServicesPage from './pages/ITDigitalServicesPage/ITDigitalServicesPage'; // Importing the IT & Digital Services page component
 import ConstructionInspectionPage from './pages/ConstructionInspectionPage/ConstructionInspectionPage';
 import DrillingInSituTestingPage from './pages/DrillingInSituTestingPage/DrillingInSituTestingPage';
@@ -119,8 +118,6 @@ function App() {
 
 
 
-            <Route path="/geo5-software" element={<Geo5Page />} />
-            <Route path="/page/geo5" element={<Geo5Page />} /> {/* Fallback route for old geo5 page */}
 
 
 

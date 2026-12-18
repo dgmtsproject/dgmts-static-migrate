@@ -3,7 +3,6 @@ import './Footer.css';
 import swamImg from '../../assets/logos/swam.png';
 import mbeImg from '../../assets/logos/mbe.png';
 import dbeImg from '../../assets/logos/dbe.png';
-import geo5Img from '../../assets/logos/geo5-logo.png';
 import logoIcon from '../../assets/logos/logo-icon.png';
 import tpBgLogo from '../../assets/logos/cropped-logo-transparent.png';
 import { supabase } from '../../supabaseClient';
@@ -207,11 +206,6 @@ const Footer = () => {
                     src={dbeImg} 
                     alt="DBE Certification" 
                     className="cert-logo"
-                  />
-                  <img 
-                    src={geo5Img} 
-                    alt="Geo5 Authorized Partner" 
-                    className="cert-logo geo5-logo"
                   />
                 </div>
               </div>

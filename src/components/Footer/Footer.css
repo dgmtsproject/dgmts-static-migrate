@@ -125,11 +125,6 @@
   opacity: 1;
 }
 
-.geo5-logo {
-  width: 120px;
-  height: auto;
-}
-
 /* Services & Contact Section */
 .footer-services-contact {
   flex: 1;
@@ -474,10 +469,6 @@
     height: 32px;
   }
   
-  .geo5-logo {
-    width: 100px;
-  }
-
   /* tighten spacing and reduce brand size on very small screens */
   .footer-brand {
     font-size: 1.5rem;

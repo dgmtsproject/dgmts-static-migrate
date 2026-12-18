@@ -102,11 +102,6 @@ export const SEO_BY_PATH = {
     description:
       'Technical papers and presentations by DGMTS engineers on geotechnical engineering and material testing.',
   },
-  '/geo5-software': {
-    title: 'GEO5 Geotechnical Software | DGMTS',
-    description:
-      'GEO5 geotechnical software solutions supported by DGMTS for engineering analysis and design.',
-  },
   '/it-services': {
     title: 'Geotechnical IT & Digital Services | DGMTS',
     description:
@@ -222,7 +217,6 @@ export const LEGACY_PATH_ALIASES = {
   '/page/who-we-are': '/about',
   '/page/careers': '/careers',
   '/page/contact': '/contact',
-  '/page/geo5': '/geo5-software',
   '/page/it-digital-services': '/it-services',
   '/page/blog': '/blog',
   '/page/location': '/location',

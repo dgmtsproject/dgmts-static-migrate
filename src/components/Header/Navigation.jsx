@@ -226,9 +226,6 @@ const Navigation = () => {
             <Link to="/it-services" className="desktop-nav-link">
               IT & Digital Services
             </Link>
-            <Link to="/geo5-software" className="desktop-nav-link">
-              GEO5 Software
-            </Link>
             <Link to="/news" className="desktop-nav-link">
               News
             </Link>
@@ -304,13 +301,6 @@ const Navigation = () => {
             onClick={() => setIsMobileMenuOpen(false)}
           >
             IT & Digital Services
-          </Link>
-          <Link
-            to="/geo5-software"
-            className="mobile-nav-link"
-            onClick={() => setIsMobileMenuOpen(false)}
-          >
-            GEO5 Software
           </Link>
           <Link
             to="/news"
